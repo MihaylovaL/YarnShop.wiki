@@ -1,7 +1,7 @@
 # Welcome to [Your Yarn Shop Name]!
 
 ## About Us
-[Your Yarn Shop Name] is your one-stop destination for all your yarn, accessories for amigurumi, and handmade toys needs. We specialize in providing high-quality yarns in a variety of colors and textures, as well as a wide range of accessories to bring your creative projects to life.
+Aranea is your one-stop destination for all your yarn, accessories for amigurumi, and handmade toys needs. We specialize in providing high-quality yarns in a variety of colors and textures, as well as a wide range of accessories to bring your creative projects to life.
 
 ## Our Products
 - **Yarns**: Explore our extensive collection of yarns, including cotton, wool, acrylic, and blends, perfect for knitting, crocheting, and crafting.
