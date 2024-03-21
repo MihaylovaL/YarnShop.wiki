@@ -1,4 +1,4 @@
-# Welcome to [Your Yarn Shop Name]!
+# Welcome to Aranea!
 
 ## About Us
 Aranea is your one-stop destination for all your yarn, accessories for amigurumi, and handmade toys needs. We specialize in providing high-quality yarns in a variety of colors and textures, as well as a wide range of accessories to bring your creative projects to life.
